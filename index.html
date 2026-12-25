@@ -2,14 +2,14 @@
 <html lang="th"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ดูผลงานตัดคลิปด้วย AI • Edit Lab ตัวต่อตัว 990 บาท</title>
-<meta name="description" content="ดูตัวอย่างโต้คลื่นและมุกลูกแมว เทียบก่อน–หลังพร้อมแทร็ก เรียนออนไลน์แบบตัวต่อตัว 1–2 ชั่วโมง พร้อมโปรแกรม Edit Lab Studio สำหรับ Windows 64 บิต">
+<meta name="description" content="ลุงเอขายเบอร์เกอร์และตัวอย่างอีก 6 คลิป เทียบก่อน–หลังพร้อมแทร็ก เรียนออนไลน์แบบตัวต่อตัว 1–2 ชั่วโมง พร้อมโปรแกรม Edit Lab Studio สำหรับ Windows 64 บิต">
 <meta name="theme-color" content="#0c1319"><meta property="og:type" content="website">
 <meta property="og:title" content="Edit Lab | ตัดคลิปด้วย AI แบบตัวต่อตัว 990 บาท">
-<meta property="og:description" content="ดูวิดีโอจริง 2 แนว สลับดูคลิปก่อน–หลังพร้อมแทร็ก แล้วลองทำกับไฟล์ของคุณเอง">
+<meta property="og:description" content="ดูคลิปลุงเอขายเบอร์เกอร์และ MAX+ 5 แนว เทียบก่อน–หลังพร้อมแทร็ก แล้วลองทำกับไฟล์ของคุณเอง">
 <meta property="og:url" content="https://jaroensakyod.github.io/edit-lab-demo/">
-<meta property="og:image" content="https://jaroensakyod.github.io/edit-lab-demo/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image" content="https://jaroensakyod.github.io/edit-lab-demo/showcase.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="mark.svg"><link rel="stylesheet" href="page.css"><script defer src="demo.js"></script>
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="page.css?v=7"><script defer src="demo.js?v=7"></script>
 </head><body>
 <svg class="symbols" xmlns="http://www.w3.org/2000/svg"><symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4.7a1.6 1.6 0 0 1 2.5-1.3l12 7.3a1.6 1.6 0 0 1 0 2.7l-12 7.3A1.6 1.6 0 0 1 6 19.3Z"/></symbol><symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol><symbol id="split" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M12 4v16"/></symbol><symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol><symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h1"/></symbol></svg>
 <header><div class="wrap top"><a class="brand" href="./"><img src="mark.svg" alt="">Edit Lab</a><nav><a href="#learn">รายละเอียดคลาส</a><button class="contact book">สอบถามเวลาเรียน <svg><use href="#arrow"/></svg></button></nav></div></header>
@@ -18,20 +18,31 @@
 <div class="lead">
 <p class="tag"><i></i> เรียนออนไลน์ตัวต่อตัว　/　1–2 ชั่วโมง</p>
 <h1>ตัดคลิปด้วย AI<br><em>จากไฟล์ของคุณ</em></h1>
-<p class="intro">ฝึกเลือกจังหวะที่น่าดู ใส่คำบนจอ และมิกซ์เสียง<br class="wide"> ลองกดดูคลิป แล้วเทียบกับภาพก่อนตัดได้เลย</p>
-</div>
-<div class="picker" aria-label="เลือกคลิปตัวอย่าง">
-<button data-key="surf" aria-pressed="true"><img alt="" src="surf.jpg"><span>โต้คลื่น<small>กีฬา · 11 วิ</small></span><svg><use href="#play"/></svg></button>
-<button data-key="cat" aria-pressed="false"><img alt="" src="cat.jpg"><span>มุกลูกแมว<small>ตลก · 10 วิ</small></span><svg><use href="#play"/></svg></button>
-</div>
-<div class="stage">
-<div class="tabs"><button id="watch" aria-pressed="true"><svg><use href="#play"/></svg>หลังตัด</button><button id="match" aria-pressed="false"><svg><use href="#split"/></svg>เทียบก่อน–หลัง</button></div>
-<div class="portrait"><video id="clip" playsinline preload="none" controls poster="surf.jpg" src="surf.mp4" aria-label="ตัวอย่างคลิปโต้คลื่นหลังตัด"></video><button id="go" aria-label="เล่นคลิปพร้อมเสียง"><svg><use href="#play"/></svg></button></div>
-<p class="caption" id="caption">ดูจังหวะตามคนโต้คลื่นและภาพช้าช่วงท้าย</p>
-<a id="alternative" href="surf.mp4" hidden>เปิดไฟล์วิดีโอโดยตรง ↗</a>
-</div>
+<p class="intro">ลองเทียบภาพก่อนและหลังตัด แล้วดูแทร็กด้านล่างว่า<br class="wide">คำบนจอ เสียง และเอฟเฟกต์เข้าตอนไหน</p>
 <div class="offer"><div class="price"><div><strong>990</strong> บาท <small>/ คน</small></div><button class="primary book">สนใจเรียน 1:1 <svg><use href="#arrow"/></svg></button></div>
 <p>รวมโปรแกรม Edit Lab Studio 5.3 สำหรับ Windows 64 บิต</p></div>
+</div>
+<div class="screen" id="screen">
+<div class="now"><h2 id="activeTitle">ลุงเอขายเบอร์เกอร์</h2><span id="number">01 / 07</span></div>
+<div class="tabs" aria-label="มุมมองคลิป"><button id="match" aria-pressed="true"><svg><use href="#split"/></svg>เทียบก่อน–หลัง + แทร็ก</button><button id="watch" aria-pressed="false"><svg><use href="#play"/></svg>หลังตัด</button></div>
+<p id="flash" hidden>คลิปนี้มีแสงกะพริบและเปลี่ยนภาพเร็ว</p>
+<div class="playground"><div id="media" class="square"><video id="clip" playsinline preload="none" controls poster="comedy-compare.jpg" src="comedy-compare.mp4" aria-label="เทียบลุงเอขายเบอร์เกอร์พร้อมแทร็ก"></video><button id="go" aria-label="เล่นคลิปพร้อมเสียง"><svg><use href="#play"/></svg></button></div></div>
+<div class="tools"><button id="jump">ดูช่วงไฮไลต์</button><a id="direct" href="comedy-compare.mp4" target="_blank" rel="noopener">เปิดไฟล์วิดีโอ ↗</a><button id="link"><svg><use href="#copy"/></svg>คัดลอกลิงก์</button></div>
+<p id="copied" role="status"></p><input id="sharebox" type="text" hidden readonly aria-label="ลิงก์คลิปนี้">
+</div>
+</section>
+<section class="gallery" id="examples">
+<div class="bar"><h2>เลือกดูผลงาน</h2><p>MAX+ 5 แนว <span>·</span> อีก 2 ตัวอย่างจากคลาส</p></div>
+<div class="reel"><button data-key="comedy" aria-pressed="true" aria-label="ดูลุงเอขายเบอร์เกอร์ 18 วินาที"><span class="thumb"><img src="comedy.jpg" alt=""><span>18 วิ</span></span><span class="copy"><small>ตลก</small><b>ลุงเอขายเบอร์เกอร์</b></span></button>
+<button data-key="podcast" aria-pressed="false" aria-label="ดูสัมภาษณ์นักวิจัย 19.6 วินาที"><span class="thumb"><img src="podcast.jpg" alt=""><span>19.6 วิ</span></span><span class="copy"><small>พอดแคสต์</small><b>สัมภาษณ์นักวิจัย</b></span></button>
+<button data-key="sell" aria-pressed="false" aria-label="ดูสาธิตสกินแคร์ 24 วินาที"><span class="thumb"><img src="sell.jpg" alt=""><span>24 วิ</span></span><span class="copy"><small>รีวิวสินค้า</small><b>สาธิตสกินแคร์</b></span></button>
+<button data-key="sport" aria-pressed="false" aria-label="ดูฟุตบอลเต็มเกม 24 วินาที"><span class="thumb"><img src="sport.jpg" alt=""><span>24 วิ</span></span><span class="copy"><small>กีฬา</small><b>ฟุตบอลเต็มเกม</b></span></button>
+<button data-key="edm" aria-pressed="false" aria-label="ดูเวทีดีเจ 24 วินาที"><span class="thumb"><img src="edm.jpg" alt=""><span>24 วิ</span></span><span class="copy"><small>EDM Festival</small><b>เวทีดีเจ</b></span></button>
+<button data-key="surf" aria-pressed="false" aria-label="ดูโต้คลื่น 11 วินาที"><span class="thumb"><img src="surf.jpg" alt=""><span>11 วิ</span></span><span class="copy"><small>กีฬา</small><b>โต้คลื่น</b></span></button>
+<button data-key="cat" aria-pressed="false" aria-label="ดูมุกลูกแมว 10.2 วินาที"><span class="thumb"><img src="cat.jpg" alt=""><span>10.2 วิ</span></span><span class="copy"><small>ตลก</small><b>มุกลูกแมว</b></span></button>
+</div>
+<div class="context"><b id="caplabel">จับจังหวะมุก</b><p id="caption"></p></div>
+<p class="note">ภาพก่อนแต่งแสดงช่วงที่เลือกตามลำดับและความเร็วของฉบับตัด เสียงที่ได้ยินมาจากฉบับหลังตัด มุมมองพร้อมแทร็กจะเลื่อนตามเวลาในคลิป MAX+ ทั้ง 5 แนว</p>
 </section>
 <section id="learn"><div class="sectionhead"><p class="tag"><i></i> คลาสตัวต่อตัว</p><h2>ใน 1–2 ชั่วโมง เราจะทำอะไรบ้าง?</h2></div>
 <div class="topics">
@@ -41,11 +52,15 @@
 </div>
 <details><summary>ต้องเตรียมอะไรก่อนเรียน?</summary><p>เตรียมคอมพิวเตอร์ Windows 64 บิต อินเทอร์เน็ต และคลิปที่คุณมีสิทธิ์ใช้งาน ถ้ายังไม่มีคลิปส่วนตัว ใช้ไฟล์ฝึกในชุดเรียนได้ โมเดลบางตัวต้องดาวน์โหลดครั้งแรก</p></details>
 <details><summary>ราคา 990 บาท รวมอะไรบ้าง?</summary><p>เรียนออนไลน์ผ่านการแชร์หน้าจอแบบตัวต่อตัว 1–2 ชั่วโมง พร้อมโปรแกรม Edit Lab Studio 5.3, Skill, คู่มือและใบงาน 9 บท คลังเสียง และโบนัส 5 อย่าง ใช้เวลาในคลาสกับงานที่คุณอยากทำ แล้วเปิดบทเรียนฝึกต่อได้เอง ค่าบริการ AI ภายนอกที่เลือกใช้เพิ่มเติมแยกต่างหาก</p></details>
-<details id="sources"><summary>เครดิตคลิปและเสียง</summary><p>โต้คลื่นที่ Salt Creek Beach โดย <a href="https://commons.wikimedia.org/wiki/File:Surfing_competition_at_Salt_Creek_Beach,_Dana_Point,_California,_USA_as_viewed_from_a_FPV_drone.webm">Daniel Peckham</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a> ตัดช่วง ปรับความเร็ว ครอปภาพ ใส่ข้อความและมิกซ์เสียงโดย Edit Lab</p><p>ภาพอ้างอิงกระโดดร่มในจอเปรียบเทียบจาก <a href="https://www.dvidshub.net/video/940239/golden-knights-b-roll-2024">Golden Knights B-Roll 2024 · Megan Hackett / DVIDS</a> ภาพดังกล่าวไม่ได้แสดงถึงการรับรองหลักสูตรโดยหน่วยงานต้นทาง</p><p><a href="https://commons.wikimedia.org/wiki/File:Cat_Jumpscare.webm">Cat Jumpscare · Panini!</a> · CC0 ปรับกรอบ ตัดจังหวะและเพิ่มข้อความ เก็บเสียงบันทึกจริง</p><p><a href="credits.txt">ที่มาและเครดิตเสียงทั้งหมด ↗</a></p></details>
+<details id="sources"><summary>เครดิตคลิปและเสียง</summary>
+<p>ลุงเอขายเบอร์เกอร์ · <a href="https://www.youtube.com/watch?v=hAkPZTC3BZ0&amp;t=1302s">Lung-A ลุงเอ</a> ตัดลำดับถามตอบและเน้นคำ ตัวเลข 5,000 บาทเป็นคำตอบสมมติในบทสนทนา</p>
+<p>สัมภาษณ์ Dr. Lucy McFadden · <a href="https://svs.gsfc.nasa.gov/12346/">NASA Goddard Space Flight Center</a> ผลิตโดย Katrina Jackson</p>
+<p>ภาพสาธิตการดูแลผิวจาก <a href="https://mixkit.co/license/modal/videoFree/">Mixkit</a> และเวทีดีเจจาก Perro Cacahuate บน Pexels ดูที่มารายคลิปในเครดิตด้านล่าง</p>
+<p><a href="https://archive.org/details/HU_Boys_Soccer_10-11-22">H.S. Boys Soccer 10-11-22 โดย MRVTV</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> เลือกช่วง ปรับกรอบภาพ ความเร็ว กราฟิกและมิกซ์เสียงใหม่โดย Edit Lab</p>
+<p>นำเสนอเพื่อสาธิตเทคนิคการตัดต่อ บุคคลและหน่วยงานในภาพไม่ได้รับรองหลักสูตรนี้</p><p>โต้คลื่นที่ Salt Creek Beach โดย <a href="https://commons.wikimedia.org/wiki/File:Surfing_competition_at_Salt_Creek_Beach,_Dana_Point,_California,_USA_as_viewed_from_a_FPV_drone.webm">Daniel Peckham</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a> ตัดช่วง ปรับความเร็ว ครอปภาพ ใส่ข้อความและมิกซ์เสียงโดย Edit Lab</p><p>ภาพอ้างอิงกระโดดร่มในจอเปรียบเทียบจาก <a href="https://www.dvidshub.net/video/940239/golden-knights-b-roll-2024">Golden Knights B-Roll 2024 · Megan Hackett / DVIDS</a> ภาพดังกล่าวไม่ได้แสดงถึงการรับรองหลักสูตรโดยหน่วยงานต้นทาง</p><p><a href="https://commons.wikimedia.org/wiki/File:Cat_Jumpscare.webm">Cat Jumpscare · Panini!</a> · CC0 ปรับกรอบ ตัดจังหวะและเพิ่มข้อความ เก็บเสียงบันทึกจริง</p><p><a href="credits.txt">ที่มาและเครดิตทั้งหมด ↗</a></p></details>
 </section>
 <footer>Edit Lab Studio <span>คลาสออนไลน์ตัวต่อตัว</span><a href="credits.txt">เครดิตสื่อ ↗</a></footer>
 </main>
-<dialog id="compare"><div class="dialogtop"><h2 id="comparetitle">เทียบ 3 จอพร้อมแทร็ก</h2><button class="close" aria-label="ปิด"><svg><use href="#close"/></svg></button></div><video id="ab" controls playsinline preload="none"></video><p id="abnote"></p><a id="opencompare" href="surf-compare.mp4" target="_blank" rel="noopener">เปิดคลิปเทียบเต็มจอ ↗</a></dialog>
 <dialog id="booking"><div class="dialogtop"><h2>สอบถามเวลาเรียน</h2><button class="close" aria-label="ปิด"><svg><use href="#close"/></svg></button></div>
 <p>คัดลอกข้อความนี้ แล้วกลับไปส่งในแชทที่ได้รับลิงก์นี้ได้เลย</p><textarea rows="3" readonly aria-label="ข้อความสำหรับสอบถาม">สนใจเรียน Edit Lab ตัวต่อตัว 990 บาท อยากทราบวันและเวลาที่ว่างครับ/ค่ะ</textarea><button class="primary" id="copybutton"><svg><use href="#copy"/></svg>คัดลอกข้อความ</button><p id="notice" role="status"></p></dialog>
 </body></html>
